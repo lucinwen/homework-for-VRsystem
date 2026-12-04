@@ -1,0 +1,19 @@
+# 系统临时/缩略图文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+
+# Unity 编译缓存（若成果包内出现）
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.opendb
+.VC.db

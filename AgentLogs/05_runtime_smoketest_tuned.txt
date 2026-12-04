@@ -1,0 +1,559 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-13162 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 58308)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13162" at "2026-12-03T17:40:03.15971Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 58308, path: "D:/Unity/Editors/2022.3.62f3c1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.16.2+bdef8f5
+  Session Id:              e4ebe0dfc8f547b69036593ab32b0c30
+  Correlation Id:          74a30c23b67fc76ae33e3700c8e9553f
+  External correlation Id: 4220203898663811198
+  Machine Id:              4rGx4mDNhZ4du1TXeT557kBTnEo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-13162" (connect: 2.91s, validation: 0.11s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-13162-notifications" at "2026-12-03T17:40:03.3492669Z"
+[Licensing::Module] Connected to LicensingClient (PId: 58308, launch time: 0.01, total connection time: 3.10s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.62f3c1 (1623fc0bbb97) revision 1451004'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 32386 MB
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-TG6B-34M5-P8FF-PB2U-XXXX"
+[Licensing::Module] Serial number assigned to: "ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-TG6B-34M5-P8FF-PB2U-XXXX"
+[Licensing::Module] Serial number assigned to: "ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX"
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\Editors\2022.3.62f3c1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+D:/Unity/Projects/SoccerExperiment
+-executeMethod
+RuntimeSmokeTest.Run
+-logFile
+D:/Unity/Projects/SoccerExperiment/smoke_log9.txt
+Successfully changed project path to: D:/Unity/Projects/SoccerExperiment
+D:/Unity/Projects/SoccerExperiment
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [58992]  Target information:
+
+Player connection [58992]  * "[IP] 10.68.222.100 [Port] 55504 [Flags] 2 [Guid] 67547304 [EditorId] 67547304 [Version] 1048832 [Id] WindowsEditor(7,wxl) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [58992] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [58992] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-48132" after 1.1 seconds.
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 7 packages:
+  Built-in packages:
+    com.unity.modules.physics@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.ugui@1.0.0 (location: D:\Unity\Projects\SoccerExperiment\Library\PackageCache\com.unity.ugui@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 1.07 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[Subsystems] Discovering subsystems at path D:/Unity/Editors/2022.3.62f3c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/Projects/SoccerExperiment/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; threaded=0; jobified=0
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-TG6B-34M5-P8FF-PB2U-XXXX"
+[Licensing::Module] Serial number assigned to: "ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX"
+Initialize mono
+Mono path[0] = 'D:/Unity/Editors/2022.3.62f3c1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/Editors/2022.3.62f3c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/Editors/2022.3.62f3c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56132
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/Editors/2022.3.62f3c1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/Unity/Editors/2022.3.62f3c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.008311 seconds.
+- Loaded All Assemblies, in  0.485 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.757 seconds
+Domain Reload Profiling: 1241ms
+	BeginReloadAssembly (183ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (201ms)
+		LoadAssemblies (182ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (198ms)
+			TypeCache.Refresh (195ms)
+				TypeCache.ScanAssembly (169ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (758ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (660ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (36ms)
+			SetLoadedEditorAssemblies (28ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (13ms)
+			ProcessInitializeOnLoadAttributes (511ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-TG6B-34M5-P8FF-PB2U-XXXX"
+[Licensing::Module] Serial number assigned to: "ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX"
+Application.AssetDatabase Initial Refresh Start
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\Unity\Projects\SoccerExperiment\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 151.5795ms
+Starting: D:\Unity\Editors\2022.3.62f3c1\Editor\Data\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Unity/Projects/SoccerExperiment
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s738ms
+*** Tundra build success (0.06 seconds), 0 items updated, 122 evaluated
+AssetDatabase: script compilation time: 3.242422s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.297 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Total cache size 117317512
+Total cache size after purge 117317512
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.805 seconds
+Domain Reload Profiling: 1104ms
+	BeginReloadAssembly (138ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (77ms)
+		LoadAssemblies (103ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (50ms)
+			TypeCache.Refresh (21ms)
+				TypeCache.ScanAssembly (9ms)
+			ScanForSourceGeneratedMonoScriptInfo (6ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (806ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (291ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (20ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (78ms)
+			ProcessInitializeOnLoadAttributes (150ms)
+			ProcessInitializeOnLoadMethodAttributes (17ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Asset Pipeline Refresh (id=58efb75733aacfd4480fca469efd5546): Total: 5.216 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=4 (actual=0, local cache=4, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=816 ms
+		Asset DB Callback time: managed=15 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=1124 ms, compile time=3249 ms, other=9 ms
+		Project Asset Count: scripts=457, non-scripts=796
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeBeforeRefreshCallbacks: 0.921ms
+	ApplyChangesToAssetFolders: 0.016ms
+	Scan: 55.802ms
+	OnSourceAssetsModified: 0.002ms
+	GetAllGuidsForCategorization: 0.272ms
+	CategorizeAssets: 37.293ms
+	ImportOutOfDateAssets: 808.984ms (-2441.926ms without children)
+		CompileScripts: 3248.730ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 1.472ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.261ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.445ms
+	PostProcessAllAssets: 15.077ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.001ms
+	UnloadStreamsBegin: 0.258ms
+	PersistCurrentRevisions: 0.064ms
+	UnloadStreamsEnd: 0.004ms
+	GenerateScriptTypeHashes: 0.075ms
+	Untracked: 4297.059ms
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 2.694ms
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "F4-TG6B-34M5-P8FF-PB2U-XXXX"
+[Licensing::Module] Serial number assigned to: "ewogICJzdWJzR3JvdXAiIDogInVuaXR5IGVkaXRvciIsCiAgIm5hbWVzcGFjZSIgOiAidW5pdHlfZWRpdG9yIiwKICAidHlwZSIgOiAiRURJVE9SIiwKICAidGFnIiA6ICJVbml0eVBlcnNvbmFsXXXX"
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-SoccerExperiment
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+ProgressiveSceneManager::Cancel()
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 20 unused Assets / (1.1 MB). Loaded Objects now: 765.
+Memory consumption went from 86.9 MB to 85.9 MB.
+Total: 5.805600 ms (FindLiveObjects: 0.098200 ms CreateObjectMapping: 0.020400 ms MarkObjects: 5.032500 ms  DeleteObjects: 0.652400 ms)
+
+Opening scene 'Assets/Scenes/SoccerExperiment.unity'
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SoccerExperiment.unity'
+	Deserialize:            6.718 ms
+	Integration:            40.745 ms
+	Integration of assets:  0.030 ms
+	Thread Wait Time:       0.042 ms
+	Total Operation Time:   47.535 ms
+Unloading 1 unused Assets / (0.5 KB). Loaded Objects now: 1163.
+Memory consumption went from 87.3 MB to 87.3 MB.
+Total: 3.565700 ms (FindLiveObjects: 0.086900 ms CreateObjectMapping: 0.019800 ms MarkObjects: 3.441900 ms  DeleteObjects: 0.016300 ms)
+
+Unity is running with Administrator privileges, which is not supported. Unity executes scripts and binary libraries in your project that may originate from third party sources and potentially be harmful to your computer. Unity may also execute scripts and binary libraries that are still under development and not yet fully tested. Running Unity with Administrator privileges may lead to catastrophic consequences, including but not limited to accidental data loss, change of global system settings or even bricking your device.
+Microsoft Media Foundation video decoding to texture disabled: graphics device is Null, only Direct3D 11 and Direct3D 12 (only on desktop) are supported for hardware-accelerated video decoding.
+[Project] Loading completed in 18.474 seconds
+	Project init time: 				12.656 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		1.080 seconds
+		Asset Database init time: 		1.425 seconds
+		Global illumination init time: 	0.031 seconds
+		Assemblies load time: 			1.263 seconds
+		Unity extensions init time: 	0.001 seconds
+		Asset Database refresh time: 	0.000 seconds
+	Scene opening time: 			0.461 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796319618572,"processId":48132,"projectLoad":18.473661800000003,"projectInit":12.6556041,"templateInit":0.0,"packageManagerInit":1.0803253,"assetDatabaseInit":1.4251303,"globalIlluminationInit":0.0311788,"assembliesLoad":1.2625968,"unityExtensionsInit":0.0008849,"assetDatabaseRefresh":0.0,"sceneOpening":0.4610977}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796319618572,"processId":48132,"editorVersion":"2022.3.62f3c1 (1623fc0bbb97)","branch":"2022.3/china_unity/release","buildType":"Release","platform":"Windows"}
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.204 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.694 seconds
+Domain Reload Profiling: 896ms
+	BeginReloadAssembly (119ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (28ms)
+	LoadAllAssembliesAndSetupDomain (12ms)
+		LoadAssemblies (82ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (694ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (266ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			SetLoadedEditorAssemblies (18ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (67ms)
+			ProcessInitializeOnLoadAttributes (133ms)
+			ProcessInitializeOnLoadMethodAttributes (20ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Asset Pipeline Refresh (id=26fa6d511f8066847ba6fbc6034c1815): Total: 1.012 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=95 ms
+		Asset DB Callback time: managed=8 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=905 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=457, non-scripts=796
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeBeforeRefreshCallbacks: 0.834ms
+	ApplyChangesToAssetFolders: 0.013ms
+	Scan: 0.001ms
+	OnSourceAssetsModified: 0.001ms
+	GetAllGuidsForCategorization: 0.181ms
+	CategorizeAssets: 18.779ms
+	ImportOutOfDateAssets: 695.334ms (692.441ms without children)
+		CompileScripts: 2.341ms
+		CollectScriptTypesHashes: 0.004ms
+		ReloadNativeAssets: 0.004ms
+		UnloadImportedAssets: 0.110ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.215ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.218ms
+	PostProcessAllAssets: 8.287ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.084ms
+	UnloadStreamsBegin: 0.330ms
+	PersistCurrentRevisions: 0.041ms
+	UnloadStreamsEnd: 0.004ms
+	GenerateScriptTypeHashes: 0.022ms
+	Untracked: 288.426ms
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            35.745 ms
+	Integration:            38.132 ms
+	Integration of assets:  0.831 ms
+	Thread Wait Time:       0.003 ms
+	Total Operation Time:   74.711 ms
+[SmokeTest] Start: kicker=True receiver=True pursuit=True mgr=True ballRb=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:Start () (at Assets/Editor/RuntimeSmokeTest.cs:39)
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 39)
+
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-SoccerExperiment
+Created GICache directory at C:/Users/13162/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.030s, timestamps: [19.630 - 19.660]
+[SmokeTest] === 第1轮踢球 ===
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:55)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 55)
+
+[SmokeTest] [第1轮踢球后] 球线速=(9.76, 0.00, 0.00) 球角速=(0.00, 0.00, -28.34) 已接球=False 追逐启用=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:102)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:59)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 102)
+
+[SmokeTest] [第1轮踢球后] B位置=(1.79, 0.08, 1.76) 球位置=(-0.46, 0.25, -1.50) 距离=3.97
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:103)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:59)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 103)
+
+[SmokeTest] [第1轮追球中] 球线速=(7.41, 0.00, 0.00) 球角速=(0.00, 0.00, -30.25) 已接球=False 追逐启用=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:102)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:62)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 102)
+
+[SmokeTest] [第1轮追球中] B位置=(0.45, 0.08, -1.43) 球位置=(3.70, 0.25, -1.50) 距离=3.25
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:103)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:62)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 103)
+
+[SmokeTest] === 按R复位 ===
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:66)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 66)
+
+[SmokeTest] [复位后] 球线速=(0.00, 0.00, 0.00) 球角速=(0.00, 0.00, 0.00) 已接球=False 追逐启用=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:102)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:69)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 102)
+
+[SmokeTest] [复位后] B位置=(4.12, 0.08, 3.62) 球位置=(-6.40, 0.25, -1.50) 距离=11.70
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:103)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:69)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 103)
+
+[SmokeTest] === 第2轮踢球 ===
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 74)
+
+[SmokeTest] [第2轮追球中] 球线速=(9.76, 0.00, 0.00) 球角速=(0.00, 0.00, -28.34) 已接球=False 追逐启用=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:102)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:78)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 102)
+
+[SmokeTest] [第2轮追球中] B位置=(-1.81, 0.08, -0.20) 球位置=(-0.43, 0.25, -1.50) 距离=1.91
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:103)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:78)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 103)
+
+[SmokeTest] [最终状态] 球线速=(7.41, 0.00, 0.00) 球角速=(0.00, 0.00, -30.25) 已接球=False 追逐启用=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:102)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:81)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 102)
+
+[SmokeTest] [最终状态] B位置=(-2.30, 0.08, -2.82) 球位置=(3.74, 0.25, -1.50) 距离=6.19
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:LogState (string) (at Assets/Editor/RuntimeSmokeTest.cs:103)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:81)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 103)
+
+[SmokeTest] === 测试结束 ===
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SmokeTestDriver:Tick () (at Assets/Editor/RuntimeSmokeTest.cs:82)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/RuntimeSmokeTest.cs Line: 82)
+
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+Unloading 42 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            30.846 ms
+	Integration:            28.631 ms
+	Integration of assets:  0.358 ms
+	Thread Wait Time:       -0.076 ms
+	Total Operation Time:   59.759 ms
+Unloading 1 unused Assets / (0.9 KB). Loaded Objects now: 1219.
+Memory consumption went from 86.2 MB to 86.2 MB.
+Total: 16.308200 ms (FindLiveObjects: 0.438200 ms CreateObjectMapping: 0.089100 ms MarkObjects: 15.675100 ms  DeleteObjects: 0.101200 ms)
+
+[UnityConnectServicesConfig] config is NOT valid, switching to default
+gi::BakeBackendSwitch: switching bake backend from 3 to 1.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
